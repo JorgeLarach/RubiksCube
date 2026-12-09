@@ -950,31 +950,14 @@ pub fn solve_internal(cube: CubieState, out: &mut [solver_move_t]) -> usize {
 }
 
 fn test_scrambled_cube(out: &mut [solver_move_t]) -> usize {
-    let solve_list:[solver_move_t; 22] = [
-solver_move_t::L,
-solver_move_t::F,
-solver_move_t::Li,
-solver_move_t::Di,
-solver_move_t::B2,
-solver_move_t::Li,
-solver_move_t::U2,
-solver_move_t::L,
-solver_move_t::B,
-solver_move_t::Ui,
+    let solve_list:[solver_move_t; 7] = [
+solver_move_t::U,
 solver_move_t::D,
-solver_move_t::R2,
-solver_move_t::B2,
-solver_move_t::D,
-solver_move_t::R2,
 solver_move_t::F2,
-solver_move_t::Di,
-solver_move_t::B2,
+solver_move_t::Ui,
+solver_move_t::F2,
+solver_move_t::R,
 solver_move_t::R2,
-solver_move_t::B2,
-solver_move_t::D,
-solver_move_t::B2
-
-
     ]; 
 
 

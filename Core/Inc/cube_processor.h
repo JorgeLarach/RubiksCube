@@ -1,5 +1,5 @@
 /*
- * cube_processing.h
+ * cube_processor.h
  *
  *  Created on: Jan 27, 2026
  *      Author: jorgelarach

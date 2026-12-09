@@ -49,6 +49,7 @@ void cube_process_uart_packet(void) {
     }
     cube_state.cube_ready = true;
     cube_state.moves_ready = false;  // Invalidate old moves
+    cube_state.motors_running = false; // redundant
 
     cube_run_solver(); // Not meant to go here obviously, just testing
     osDelay(1000);
@@ -82,7 +83,7 @@ void cube_run_solver(void) {
 }
 
 void cube_run_motors(void) {
-    if (!cube_state.moves_ready || cube_state.motors_running) return;
+//    if (!cube_state.moves_ready || cube_state.motors_running) return;
 
     cube_state.motors_running = true;
 
