@@ -4,6 +4,8 @@
 //  Created on: Jan 23, 2026
 //      Author: jorgelarach
 //
+// To install armv7 architecture,
+// rustup target add thumbv7em-none-eabihf
 
 // To build this project for armv7 architecture, 
 // cargo build --target thumbv7em-none-eabihf --release

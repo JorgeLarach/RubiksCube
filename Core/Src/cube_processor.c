@@ -4,6 +4,7 @@
  *  Created on: Jan 27, 2026
  *      Author: jorgelarach
  */
+#include <stdio.h>
 
 #include "cube_processor.h"
 #include "uart_cube.h"  // for rx_buffer
